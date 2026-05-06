@@ -1,0 +1,26 @@
+{
+  "aoi_source": "polygon",
+  "static_map": {
+    "kind": "static_ndmi",
+    "aoi_id": "grosses_moor_polygon",
+    "scene_id": "20240306T101759_20240306T102027_T32UPD",
+    "scene_date": "2024-03-06",
+    "cloud_pct": 13.261323,
+    "png_path": "/Users/patrick/moorwatch/data/grosses_moor_polygon_ndmi_map_2024-03-06.png",
+    "generated_at_utc": "2026-05-05T08:13:40.047552Z"
+  },
+  "change_map": {
+    "kind": "ndmi_change",
+    "aoi_id": "grosses_moor_polygon",
+    "early_date": "2023-06-10",
+    "late_date": "2024-03-06",
+    "delta_stats": {
+      "NDMI_change_mean": -0.14534843219217725,
+      "NDMI_change_p10": -0.41233032866060765,
+      "NDMI_change_p50": -0.11145824191697759,
+      "NDMI_change_p90": 0.0800096998012861
+    },
+    "png_path": "/Users/patrick/moorwatch/data/grosses_moor_polygon_ndmi_change_2023-06-10_to_2024-03-06.png",
+    "generated_at_utc": "2026-05-05T08:13:47.402473Z"
+  }
+}

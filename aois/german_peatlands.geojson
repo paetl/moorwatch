@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "name": "moorwatch_german_peatlands_v1",
+  "description": "Bounding-box AOIs for representative German peatland sites. Coordinates are approximate (WGS84) and intended for prototype development. For production, replace with authoritative polygons from the Thünen Institute organic soils map (Wittnebel et al. 2023) or the Greifswald Mire Centre.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "diepholz",
+        "name": "Diepholzer Moorniederung",
+        "state": "Niedersachsen",
+        "type": "raised_bog_complex",
+        "rewetting_status": "active_restoration",
+        "approx_area_ha": 15000,
+        "notes": "One of the largest raised bog complexes in NW Germany; site of large-scale rewetting under EU LIFE projects."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [8.30, 52.50],
+          [8.55, 52.50],
+          [8.55, 52.65],
+          [8.30, 52.65],
+          [8.30, 52.50]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "grosses_moor",
+        "name": "Grosses Moor bei Gifhorn",
+        "state": "Niedersachsen",
+        "type": "raised_bog",
+        "rewetting_status": "partially_rewetted",
+        "approx_area_ha": 2700,
+        "notes": "Nature reserve and Natura 2000 site; long-running peat extraction history with ongoing restoration."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [10.45, 52.50],
+          [10.65, 52.50],
+          [10.65, 52.62],
+          [10.45, 52.62],
+          [10.45, 52.50]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "teufelsmoor",
+        "name": "Teufelsmoor",
+        "state": "Niedersachsen",
+        "type": "fen_bog_mosaic",
+        "rewetting_status": "mixed",
+        "approx_area_ha": 50000,
+        "notes": "Large lowland mire NE of Bremen; mix of degraded agricultural use and restoration areas."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [8.75, 53.15],
+          [9.00, 53.15],
+          [9.00, 53.30],
+          [8.75, 53.30],
+          [8.75, 53.15]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "muritz",
+        "name": "Mueritz-Nationalpark Peatlands",
+        "state": "Mecklenburg-Vorpommern",
+        "type": "fen_complex",
+        "rewetting_status": "protected_natural",
+        "approx_area_ha": 32000,
+        "notes": "Includes well-preserved kettle-hole mires; reference area for near-natural peatland conditions."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [12.75, 53.30],
+          [13.05, 53.30],
+          [13.05, 53.45],
+          [12.75, 53.45],
+          [12.75, 53.30]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rhinluch",
+        "name": "Rhinluch",
+        "state": "Brandenburg",
+        "type": "fen",
+        "rewetting_status": "agricultural_drained",
+        "approx_area_ha": 16000,
+        "notes": "Large drained fen in extensive agricultural use; high rewetting potential and high current GHG emissions."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [12.70, 52.78],
+          [12.95, 52.78],
+          [12.95, 52.92],
+          [12.70, 52.92],
+          [12.70, 52.78]
+        ]]
+      }
+    }
+  ]
+}

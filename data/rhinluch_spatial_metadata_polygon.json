@@ -1,0 +1,26 @@
+{
+  "aoi_source": "polygon",
+  "static_map": {
+    "kind": "static_ndmi",
+    "aoi_id": "rhinluch_polygon",
+    "scene_id": "20240308T100841_20240308T101546_T33UUT",
+    "scene_date": "2024-03-08",
+    "cloud_pct": 0.003463,
+    "png_path": "/Users/patrick/moorwatch/data/rhinluch_polygon_ndmi_map_2024-03-08.png",
+    "generated_at_utc": "2026-05-05T08:19:11.773041Z"
+  },
+  "change_map": {
+    "kind": "ndmi_change",
+    "aoi_id": "rhinluch_polygon",
+    "early_date": "2023-06-05",
+    "late_date": "2024-03-08",
+    "delta_stats": {
+      "NDMI_change_mean": -0.03082885535443,
+      "NDMI_change_p10": -0.2614444778134595,
+      "NDMI_change_p50": -0.0038884846363403088,
+      "NDMI_change_p90": 0.15978505201258675
+    },
+    "png_path": "/Users/patrick/moorwatch/data/rhinluch_polygon_ndmi_change_2023-06-05_to_2024-03-08.png",
+    "generated_at_utc": "2026-05-05T08:19:20.665551Z"
+  }
+}

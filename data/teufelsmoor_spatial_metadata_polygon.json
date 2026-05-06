@@ -1,0 +1,26 @@
+{
+  "aoi_source": "polygon",
+  "static_map": {
+    "kind": "static_ndmi",
+    "aoi_id": "teufelsmoor_polygon",
+    "scene_id": "20240309T102749_20240309T103240_T32UME",
+    "scene_date": "2024-03-09",
+    "cloud_pct": 0.051395,
+    "png_path": "/Users/patrick/moorwatch/data/teufelsmoor_polygon_ndmi_map_2024-03-09.png",
+    "generated_at_utc": "2026-05-05T08:15:43.321746Z"
+  },
+  "change_map": {
+    "kind": "ndmi_change",
+    "aoi_id": "teufelsmoor_polygon",
+    "early_date": "2023-07-08",
+    "late_date": "2024-03-09",
+    "delta_stats": {
+      "NDMI_change_mean": -0.16484477270342224,
+      "NDMI_change_p10": -0.40226912992643626,
+      "NDMI_change_p50": -0.1679690170294494,
+      "NDMI_change_p90": 0.08204296875980178
+    },
+    "png_path": "/Users/patrick/moorwatch/data/teufelsmoor_polygon_ndmi_change_2023-07-08_to_2024-03-09.png",
+    "generated_at_utc": "2026-05-05T08:15:54.429781Z"
+  }
+}

@@ -1,0 +1,21 @@
+# MoorWatch — pretotype/prototype dependencies
+# Core scientific computing
+numpy>=1.24
+pandas>=2.0
+
+# Google Earth Engine (free for research / non-commercial)
+earthengine-api>=0.1.380
+geemap>=0.32
+
+# Geospatial helpers
+geopandas>=0.14
+shapely>=2.0
+
+# Visualisation & dashboard (April milestone)
+matplotlib>=3.7
+plotly>=5.18
+streamlit>=1.30
+altair>=5.0
+
+# Testing
+pytest>=8.0

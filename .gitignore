@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MoorWatch-specific
+# Earth Engine credentials (must never be committed)
+*-credentials.json
+.config/earthengine/
+
+# Synthetic development files (kept locally for testing, not for public repo)
+data/*SYNTHETIC*
+
+# Build artefacts
+dist/
+build/

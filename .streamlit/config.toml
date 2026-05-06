@@ -1,0 +1,19 @@
+# MoorWatch — Streamlit configuration
+# Theming consistent with the dashboard's existing green palette.
+
+[theme]
+primaryColor = "#2c5530"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7f5"
+textColor = "#262626"
+font = "sans serif"
+
+[server]
+# Show a friendly message instead of full tracebacks to public users.
+showErrorDetails = false
+# Don't auto-rerun on file save in production.
+runOnSave = false
+
+[browser]
+# Don't track usage on the public deployment.
+gatherUsageStats = false
